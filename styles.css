@@ -1,0 +1,69 @@
+#encabezado{
+    display: flex;
+    background-color: black;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+}
+
+.caja1{
+background: url('/Assets/images/background.png')center;
+display: flex;
+align-items: flex-start;
+flex-wrap: wrap;
+flex-direction: column;
+width: 100%;
+height: 50vh;
+justify-content: center;
+color: aliceblue;
+}
+
+.caja1-text{
+    display: flex;
+}
+.caja2{
+display: flex;
+align-items: center;
+flex-wrap: wrap;
+flex-direction: column;
+justify-content: center;
+background-color: rgba(241, 89, 19, 0.877);
+
+}
+#titulo2{
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.marco{
+    width: 60%;
+    background-color: rgb(12, 12, 12);
+    margin-bottom: 64px
+}
+
+.caja3{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    background-color: black;
+    color: aliceblue;
+}
+
+.logo{
+    display: flex;
+    color: white;
+}
+.titulo-texto{
+
+color: aliceblue;
+
+}
+.marco img{
+    width: 100%;
+}
+#cuadros{
+    gap: 30px;
+    display: flex;
+}
